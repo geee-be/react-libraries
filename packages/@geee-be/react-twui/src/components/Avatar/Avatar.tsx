@@ -2,7 +2,7 @@
 
 import * as AvatarPrimitive from '@radix-ui/react-avatar';
 import type * as React from 'react';
-import { cn } from '../../helpers/utils';
+import { cn } from '../../helpers/utils.js';
 
 export const Avatar = ({
   ref,

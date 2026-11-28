@@ -11,11 +11,11 @@ import {
   useRef,
   useState,
 } from 'react';
-import { Style } from '../../helpers/style';
-import { cn } from '../../helpers/utils';
-import { Button } from '../Button';
-import { Input } from '../Input';
-import { Popover, PopoverContent, PopoverTrigger } from '../Popover';
+import { Style } from '../../helpers/style.js';
+import { cn } from '../../helpers/utils.js';
+import { Button } from '../Button/index.js';
+import { Input } from '../Input/index.js';
+import { Popover, PopoverContent, PopoverTrigger } from '../Popover/index.js';
 
 type YearPickerElement = Omit<HTMLInputElement, 'onChange' | 'value'> & {
   onChange: (event: ChangeEvent<YearPickerElement>) => void;

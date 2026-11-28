@@ -25,7 +25,7 @@ import {
   SidebarSeparator as SidebarSeparatorComponent,
   SidebarTrigger as SidebarTriggerComponent,
   useSidebar,
-} from './Sidebar';
+} from './Sidebar.js';
 
 // Define the compound type
 type SidebarCompound = typeof SidebarComponent & {

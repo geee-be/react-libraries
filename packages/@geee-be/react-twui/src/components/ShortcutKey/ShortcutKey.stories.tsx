@@ -1,6 +1,6 @@
 import type { Meta } from '@storybook/react-vite';
 import type { FC } from 'react';
-import { ShortcutKey } from './index';
+import { ShortcutKey } from './index.js';
 
 const meta = {
   component: ShortcutKey,

@@ -1,5 +1,5 @@
 import type { FC } from 'react';
-import { Skeleton } from './Skeleton';
+import { Skeleton } from './Skeleton.js';
 
 type Props = { fields?: number };
 

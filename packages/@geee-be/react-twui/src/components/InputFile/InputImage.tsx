@@ -5,15 +5,15 @@ import { ChevronLeft, CircleCheckBig } from 'lucide-react';
 import { type ReactNode, useCallback, useMemo, useRef, useState } from 'react';
 import type { CropperProps, CropperRef } from 'react-advanced-cropper';
 import type { DropzoneOptions } from 'react-dropzone-esm';
-import { cn } from '../../helpers/utils';
-import { Button } from '../Button';
-import { Cropper } from '../Cropper';
-import { Dialog, DialogContent, DialogTitle } from '../Dialog';
-import { Spinner } from '../Spinner';
-import { InputFile } from './InputFile';
-import type { ImageSpec } from './types';
-import { exportImage, finalSize } from './utils';
-import type { borderVariants } from './variants';
+import { cn } from '../../helpers/utils.js';
+import { Button } from '../Button/index.js';
+import { Cropper } from '../Cropper/index.js';
+import { Dialog, DialogContent, DialogTitle } from '../Dialog/index.js';
+import { Spinner } from '../Spinner/index.js';
+import { InputFile } from './InputFile.js';
+import type { ImageSpec } from './types.js';
+import { exportImage, finalSize } from './utils.js';
+import type { borderVariants } from './variants.js';
 
 export type InputImageProps = VariantProps<typeof borderVariants> &
   Omit<DropzoneOptions, 'maxFiles' | 'minFiles' | 'placeholder'> &

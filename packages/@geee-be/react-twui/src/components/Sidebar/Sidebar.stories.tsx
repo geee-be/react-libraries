@@ -22,12 +22,12 @@ import {
   SquareTerminal,
   Trash2,
 } from 'lucide-react';
-import { Avatar, AvatarFallback, AvatarImage } from '../Avatar';
+import { Avatar, AvatarFallback, AvatarImage } from '../Avatar/index.js';
 import {
   Collapsible,
   CollapsibleContent,
   CollapsibleTrigger,
-} from '../Collapsible';
+} from '../Collapsible/index.js';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -37,7 +37,7 @@ import {
   DropdownMenuSeparator,
   DropdownMenuShortcut,
   DropdownMenuTrigger,
-} from '../DropdownMenu';
+} from '../DropdownMenu/index.js';
 import {
   Sidebar,
   SidebarContent,
@@ -55,7 +55,7 @@ import {
   SidebarProvider,
   SidebarRail,
   SidebarTrigger,
-} from './Sidebar';
+} from './Sidebar.js';
 
 const meta: Meta<typeof Sidebar> = {
   component: Sidebar,

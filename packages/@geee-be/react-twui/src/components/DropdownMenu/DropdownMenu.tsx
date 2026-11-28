@@ -3,7 +3,7 @@
 import * as DropdownMenuPrimitive from '@radix-ui/react-dropdown-menu';
 import { Check, ChevronRight, Circle } from 'lucide-react';
 import type * as React from 'react';
-import { cn } from '../../helpers/utils';
+import { cn } from '../../helpers/utils.js';
 
 // Own wrapper: compound sub-components are attached to this function, so it must not be
 // the shared Radix Root itself (which Dialog and Sheet would otherwise both mutate).

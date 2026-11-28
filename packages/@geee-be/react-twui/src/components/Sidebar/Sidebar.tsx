@@ -5,18 +5,18 @@ import { Slot } from '@radix-ui/react-slot';
 import { cva, type VariantProps } from 'cva';
 import { PanelLeft } from 'lucide-react';
 import * as React from 'react';
-import { Style } from '../../helpers/style';
-import { cn } from '../../helpers/utils';
-import { Button } from '../Button';
-import { Input } from '../Input';
-import { Separator } from '../Separator/Separator';
-import { Sheet, SheetContent } from '../Sheet/Sheet';
-import { Skeleton } from '../Skeleton';
+import { Style } from '../../helpers/style.js';
+import { cn } from '../../helpers/utils.js';
+import { Button } from '../Button/index.js';
+import { Input } from '../Input/index.js';
+import { Separator } from '../Separator/Separator.js';
+import { Sheet, SheetContent } from '../Sheet/Sheet.js';
+import { Skeleton } from '../Skeleton/index.js';
 import {
   Tooltip,
   type TooltipContent,
   TooltipProvider,
-} from '../Tooltip/Tooltip';
+} from '../Tooltip/Tooltip.js';
 
 const SIDEBAR_COOKIE_NAME = 'sidebar:state';
 const SIDEBAR_COOKIE_MAX_AGE = 60 * 60 * 24 * 7;

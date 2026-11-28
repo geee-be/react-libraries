@@ -1,8 +1,8 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
-import { Button } from '../Button';
-import { Input } from '../Input';
-import { Label } from '../Label';
+import { Button } from '../Button/index.js';
+import { Input } from '../Input/index.js';
+import { Label } from '../Label/index.js';
 import { Dialog } from './index.js';
 
 const meta = {

@@ -11,11 +11,11 @@ import {
   type Message,
   type ValidationRule,
 } from 'react-hook-form';
-import { FormControl } from '../FormControl/FormControl';
-import type { LabelProps } from '../Label/Label';
-import { Skeleton } from '../Skeleton/Skeleton';
-import type { LabelHelperProps } from '../types';
-import { InputFile, type InputFileProps } from './InputFile';
+import { FormControl } from '../FormControl/FormControl.js';
+import type { LabelProps } from '../Label/Label.js';
+import { Skeleton } from '../Skeleton/Skeleton.js';
+import type { LabelHelperProps } from '../types.js';
+import { InputFile, type InputFileProps } from './InputFile.js';
 
 export type FormInputFileProps<
   T extends FieldValues,

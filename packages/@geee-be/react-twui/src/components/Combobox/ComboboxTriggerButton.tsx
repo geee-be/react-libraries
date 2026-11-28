@@ -1,8 +1,8 @@
 import { ChevronDownIcon } from '@radix-ui/react-icons';
 import type { ComponentPropsWithoutRef, ReactNode } from 'react';
-import { Style } from '../../helpers/style';
-import { cn } from '../../helpers/utils';
-import { Button } from '../Button';
+import { Style } from '../../helpers/style.js';
+import { cn } from '../../helpers/utils.js';
+import { Button } from '../Button/index.js';
 
 const ComboboxTriggerButton = ({
   ref,

@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
-import { Async } from './index';
+import { Async } from './index.js';
 
 const meta: Meta<typeof Async> = {
   title: 'Async',

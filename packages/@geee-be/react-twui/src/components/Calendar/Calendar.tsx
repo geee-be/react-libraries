@@ -3,8 +3,8 @@
 import * as locales from 'date-fns/locale';
 import { ChevronLeftIcon, ChevronRightIcon } from 'lucide-react';
 import { type Chevron, DayPicker } from 'react-day-picker';
-import { buttonVariants } from '../../components/Button/variants';
-import { cn } from '../../helpers/utils';
+import { buttonVariants } from '../../components/Button/variants.js';
+import { cn } from '../../helpers/utils.js';
 
 export type CalendarProps = React.ComponentProps<typeof DayPicker>;
 

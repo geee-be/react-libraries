@@ -4,7 +4,7 @@ import {
   Collapsible as CollapsibleComponent,
   CollapsibleContent as CollapsibleContentComponent,
   CollapsibleTrigger as CollapsibleTriggerComponent,
-} from './Collapsible';
+} from './Collapsible.js';
 
 type CollapsibleCompound = typeof CollapsibleComponent & {
   Root: typeof CollapsibleComponent;

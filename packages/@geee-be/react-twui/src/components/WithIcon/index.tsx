@@ -1,5 +1,5 @@
 import type { FC, PropsWithChildren, ReactNode } from 'react';
-import { cn } from '../../helpers/utils';
+import { cn } from '../../helpers/utils.js';
 
 interface Props {
   className?: string;

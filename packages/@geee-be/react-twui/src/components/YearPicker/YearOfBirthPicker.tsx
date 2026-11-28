@@ -1,7 +1,7 @@
 'use client';
 
 import type { ChangeEvent, InputHTMLAttributes } from 'react';
-import { YearPicker } from './YearPicker';
+import { YearPicker } from './YearPicker.js';
 
 type YearOfBirthPickerElement = Omit<HTMLInputElement, 'onChange' | 'value'> & {
   onChange: (event: ChangeEvent<YearOfBirthPickerElement>) => void;

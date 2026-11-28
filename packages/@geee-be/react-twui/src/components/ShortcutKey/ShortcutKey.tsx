@@ -1,5 +1,5 @@
 import type { HTMLAttributes } from 'react';
-import { cn } from '../../helpers/utils';
+import { cn } from '../../helpers/utils.js';
 
 const ShortcutKey = ({
   className,

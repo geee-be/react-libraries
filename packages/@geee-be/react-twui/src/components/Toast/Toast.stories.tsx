@@ -1,8 +1,8 @@
 import { sleep } from '@geee-be/core';
 import type { Meta } from '@storybook/react-vite';
 import type { FC } from 'react';
-import { Button } from '../Button';
-import { Toaster, type ToastOptions, ToastType, toast } from './index';
+import { Button } from '../Button/index.js';
+import { Toaster, type ToastOptions, ToastType, toast } from './index.js';
 
 const meta = {
   component: Toaster,

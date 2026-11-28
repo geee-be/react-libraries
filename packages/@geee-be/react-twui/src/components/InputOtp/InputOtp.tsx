@@ -3,7 +3,7 @@
 import { OTPInput, OTPInputContext } from 'input-otp';
 import { Dot } from 'lucide-react';
 import * as React from 'react';
-import { cn } from '../../helpers/utils';
+import { cn } from '../../helpers/utils.js';
 
 /* ---------------------------------- Types --------------------------------- */
 export type InputOtpElement = React.ComponentRef<typeof OTPInput>;

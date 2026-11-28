@@ -1,5 +1,5 @@
 import type { Size } from 'advanced-cropper';
-import type { ImageBinary, ImageSpec, ValueType } from './types';
+import type { ImageBinary, ImageSpec, ValueType } from './types.js';
 
 // Function to export the canvas with a different size
 export const exportImage = async (

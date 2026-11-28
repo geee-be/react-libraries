@@ -9,7 +9,7 @@ import {
   Settings,
   User,
 } from 'lucide-react';
-import { WithIcon } from './index';
+import { WithIcon } from './index.js';
 
 const meta: Meta<typeof WithIcon> = {
   component: WithIcon,

@@ -1,8 +1,8 @@
 import { ChevronLeft, ChevronRight, MoreHorizontal } from 'lucide-react';
 import type * as React from 'react';
-import { cn } from '../../helpers/utils';
-import type { ButtonProps } from '../Button';
-import { buttonVariants } from '../Button/variants';
+import { cn } from '../../helpers/utils.js';
+import type { ButtonProps } from '../Button/index.js';
+import { buttonVariants } from '../Button/variants.js';
 
 const PaginationComponent = ({
   className,

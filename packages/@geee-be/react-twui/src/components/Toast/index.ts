@@ -2,7 +2,7 @@ export {
   type ToastOptions,
   toast,
 } from 'react-toastify';
-export { Toaster, type ToasterProps } from './Toaster';
+export { Toaster, type ToasterProps } from './Toaster.js';
 
 export const ToastType = {
   info: 'info',

@@ -1,7 +1,7 @@
 import { Card as CardComponent } from './Card.js';
-import { CardContent as CardContentComponent } from './CardContent';
-import { CardFooter as CardFooterComponent } from './CardFooter';
-import { CardHeader as CardHeaderComponent } from './CardHeader';
+import { CardContent as CardContentComponent } from './CardContent.js';
+import { CardFooter as CardFooterComponent } from './CardFooter.js';
+import { CardHeader as CardHeaderComponent } from './CardHeader.js';
 
 type CardCompound = typeof CardComponent & {
   Root: typeof CardComponent;

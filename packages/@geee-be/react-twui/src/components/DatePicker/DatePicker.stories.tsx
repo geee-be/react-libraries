@@ -1,6 +1,6 @@
 import type { Meta, StoryObj } from '@storybook/react-vite';
 import { useState } from 'react';
-import { DatePicker } from './';
+import { DatePicker } from './index.js';
 
 const meta = {
   component: DatePicker,

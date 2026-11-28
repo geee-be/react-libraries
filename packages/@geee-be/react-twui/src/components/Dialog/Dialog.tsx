@@ -3,8 +3,8 @@
 import * as DialogPrimitive from '@radix-ui/react-dialog';
 import { X } from 'lucide-react';
 import type * as React from 'react';
-import { Style } from '../../helpers/style';
-import { cn } from '../../helpers/utils';
+import { Style } from '../../helpers/style.js';
+import { cn } from '../../helpers/utils.js';
 
 // Own wrapper: compound sub-components are attached to this function, so it must not be
 // the shared Radix Root itself (which Dialog and Sheet would otherwise both mutate).

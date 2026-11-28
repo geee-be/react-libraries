@@ -4,10 +4,10 @@ import { format } from 'date-fns';
 import { Calendar as CalendarIcon } from 'lucide-react';
 import { useEffect, useState } from 'react';
 import type { DateRange, Modifiers, OnSelectHandler } from 'react-day-picker';
-import { cn } from '../../helpers/utils';
-import { Button } from '../Button';
-import { Calendar } from '../Calendar';
-import { Popover, PopoverContent, PopoverTrigger } from '../Popover';
+import { cn } from '../../helpers/utils.js';
+import { Button } from '../Button/index.js';
+import { Calendar } from '../Calendar/index.js';
+import { Popover, PopoverContent, PopoverTrigger } from '../Popover/index.js';
 
 type ValueProps<T> = {
   /** Current date value (controlled component) */

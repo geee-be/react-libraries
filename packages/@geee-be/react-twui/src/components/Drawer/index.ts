@@ -12,7 +12,7 @@ import {
   DrawerPortal as DrawerPortalComponent,
   DrawerTitle as DrawerTitleComponent,
   DrawerTrigger as DrawerTriggerComponent,
-} from './Drawer';
+} from './Drawer.js';
 
 type DrawerCompound = typeof DrawerComponent & {
   Root: typeof DrawerComponent;
@@ -56,4 +56,4 @@ export {
   DrawerTriggerComponent as DrawerTrigger,
 };
 
-export type { DrawerProps } from './Drawer';
+export type { DrawerProps } from './Drawer.js';

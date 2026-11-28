@@ -3,8 +3,8 @@
 import type { VariantProps } from 'cva';
 import { memo, type PropsWithChildren } from 'react';
 import { type DropzoneOptions, useDropzone } from 'react-dropzone-esm';
-import { cn } from '../../helpers/utils';
-import { borderVariants } from './variants';
+import { cn } from '../../helpers/utils.js';
+import { borderVariants } from './variants.js';
 
 export type InputFileProps = VariantProps<typeof borderVariants> &
   Omit<DropzoneOptions, 'maxFiles' | 'minFiles'> &

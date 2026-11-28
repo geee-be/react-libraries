@@ -1,6 +1,6 @@
 import type { VariantProps } from 'cva';
-import { cn } from '../../helpers/utils';
-import { spinnerVariants } from './variants';
+import { cn } from '../../helpers/utils.js';
+import { spinnerVariants } from './variants.js';
 
 export type SpinnerProps = React.ButtonHTMLAttributes<HTMLDivElement> &
   VariantProps<typeof spinnerVariants>;

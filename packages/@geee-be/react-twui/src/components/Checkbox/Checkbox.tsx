@@ -2,10 +2,10 @@ import * as CheckboxPrimitive from '@radix-ui/react-checkbox';
 import { Slot } from '@radix-ui/react-slot';
 import * as React from 'react';
 import type { FieldError } from 'react-hook-form';
-import { fieldError } from '../../helpers/field-error';
-import { cn, isReactElement } from '../../helpers/utils';
-import { Label, type LabelProps } from '../Label';
-import type { LabelHelperProps } from '../types';
+import { fieldError } from '../../helpers/field-error.js';
+import { cn, isReactElement } from '../../helpers/utils.js';
+import { Label, type LabelProps } from '../Label/index.js';
+import type { LabelHelperProps } from '../types.js';
 
 /* ---------------------------------- Types --------------------------------- */
 export type CheckboxElement = React.ComponentRef<typeof CheckboxPrimitive.Root>;

@@ -3,9 +3,9 @@
 import type { VariantProps } from 'cva';
 import type * as React from 'react';
 import { Drawer as DrawerPrimitive } from 'vaul';
-import { Style } from '../../helpers/style';
-import { cn } from '../../helpers/utils';
-import { contentVariants } from './variants';
+import { Style } from '../../helpers/style.js';
+import { cn } from '../../helpers/utils.js';
+import { contentVariants } from './variants.js';
 
 export type DrawerProps = React.ComponentProps<typeof DrawerPrimitive.Root>;
 

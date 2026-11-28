@@ -16,7 +16,7 @@ import {
   DropdownMenuSubContent as DropdownMenuSubContentComponent,
   DropdownMenuSubTrigger as DropdownMenuSubTriggerComponent,
   DropdownMenuTrigger as DropdownMenuTriggerComponent,
-} from './DropdownMenu';
+} from './DropdownMenu.js';
 
 type DropdownMenuCompound = typeof DropdownMenuComponent & {
   Root: typeof DropdownMenuComponent;

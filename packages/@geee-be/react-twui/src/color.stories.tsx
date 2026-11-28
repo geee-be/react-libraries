@@ -1,7 +1,7 @@
 // Color palette stories demonstrating the theme system
 // This shows all color variants and how they work in light/dark modes
 
-import { Button } from './components/Button';
+import { Button } from './components/Button/index.js';
 
 interface Story {
   render: () => JSX.Element;

@@ -6,7 +6,7 @@ import {
   Popover as PopoverComponent,
   PopoverContent as PopoverContentComponent,
   PopoverTrigger as PopoverTriggerComponent,
-} from './Popover';
+} from './Popover.js';
 
 type PopoverCompound = typeof PopoverComponent & {
   Root: typeof PopoverComponent;

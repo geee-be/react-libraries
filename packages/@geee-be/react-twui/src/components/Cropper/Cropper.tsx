@@ -16,7 +16,7 @@ import {
   useScaleImageOptions,
 } from 'react-advanced-cropper';
 import { useDebouncedCallback } from 'use-debounce';
-import { cn } from '../../helpers/utils';
+import { cn } from '../../helpers/utils.js';
 
 const getAspectRatio = (state: CropperState, settings: CoreSettings) => {
   const aspectRatio =
