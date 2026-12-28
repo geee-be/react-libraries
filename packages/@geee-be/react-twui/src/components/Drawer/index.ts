@@ -42,6 +42,7 @@ const Drawer: DrawerCompound = Object.assign(DrawerComponent, {
   Trigger: DrawerTriggerComponent,
 });
 
+export type { DrawerProps } from './Drawer.js';
 export {
   Drawer,
   DrawerCloseComponent as DrawerClose,
@@ -55,5 +56,3 @@ export {
   DrawerTitleComponent as DrawerTitle,
   DrawerTriggerComponent as DrawerTrigger,
 };
-
-export type { DrawerProps } from './Drawer.js';

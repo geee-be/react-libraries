@@ -36,6 +36,7 @@ const Command: CommandCompound = Object.assign(CommandComponent, {
   Separator: CommandSeparatorComponent,
 });
 
+export type { CommandDialogProps } from './Command.js';
 export {
   Command,
   CommandDialogComponent as CommandDialog,
@@ -47,5 +48,3 @@ export {
   CommandLoadingComponent as CommandLoading,
   CommandSeparatorComponent as CommandSeparator,
 };
-
-export type { CommandDialogProps } from './Command.js';
