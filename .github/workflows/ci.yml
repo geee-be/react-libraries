@@ -27,3 +27,6 @@ jobs:
       - run: pnpm -w build
 
       - run: pnpm -w lint
+
+      # Catches release-time versioning failures before merge; changes are discarded
+      - run: pnpm changeset version --allow-no-changes
