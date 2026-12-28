@@ -1,5 +1,11 @@
 # @geee-be/react-twui
 
+## 2.3.11
+
+### Patch Changes
+
+- fdc12e2: Add explicit `.js` extensions to relative imports so published `.js` and `.d.ts` files resolve under `node16`/`nodenext` module resolution (fixes exports silently becoming `any`).
+
 ## 2.3.10
 
 ### Patch Changes
