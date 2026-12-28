@@ -16,7 +16,6 @@ const Label: LabelCompound = Object.assign(LabelComponent, {
   Helper: LabelHelperComponent,
 });
 
-export { Label, LabelHelperComponent as LabelHelper };
-
 // Export types for backward compatibility
 export type { LabelElement, LabelProps } from './Label.js';
+export { Label, LabelHelperComponent as LabelHelper };

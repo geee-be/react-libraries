@@ -24,6 +24,7 @@ const Carousel: CarouselCompound = Object.assign(CarouselComponent, {
   Previous: CarouselPreviousComponent,
 });
 
+export type { CarouselApi } from './Carousel.js';
 export {
   Carousel,
   CarouselContentComponent as CarouselContent,
@@ -31,5 +32,3 @@ export {
   CarouselNextComponent as CarouselNext,
   CarouselPreviousComponent as CarouselPrevious,
 };
-
-export type { CarouselApi } from './Carousel.js';
