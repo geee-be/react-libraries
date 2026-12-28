@@ -17,16 +17,12 @@
     "start:dev": "pnpm --stream --parallel -r start:dev"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.12",
-    "@changesets/cli": "3.2.0",
-    "@swc/cli": "^0.8.2",
-    "@swc/core": "^1.16.32",
-    "@types/node": "^26.6.12",
-    "chokidar": "^6.0.1",
-    "esbuild": "^0.28.2",
+    "@biomejs/biome": "2.4.4",
+    "@changesets/cli": "2.29.6",
+    "@types/node": "^24.3.1",
     "rimraf": "^6.1.6",
     "ts-unused-exports": "^11.0.1",
-    "typescript": "^7.1.2"
+    "typescript": "^5.9.2"
   },
   "packageManager": "pnpm@11.20.0+sha512.9a6f330a95b66446ea088faf1521405a8a01f07fde7124cc9958dfed52d4bb436737e65b08f85f37b46fcba375092558ac51262b816844b22f63406ed166bfee"
 }
