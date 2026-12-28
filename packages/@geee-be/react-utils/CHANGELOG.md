@@ -1,5 +1,11 @@
 # @geee-be/react-utils
 
+## 1.5.2
+
+### Patch Changes
+
+- e9d8ece: Weekly dependency refresh (build tooling only, no runtime changes): TypeScript 6 (via npm alias), esbuild 0.28, @swc/core 1.16 + @swc/cli 0.8, chokidar 6, Biome 2.6, @types/node 26, rimraf 6.1. Bumped via deps/weekly-update PR #151.
+
 ## 1.5.1
 
 ### Patch Changes
