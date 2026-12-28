@@ -5,6 +5,7 @@
     "declaration": true,
     "declarationMap": true,
     "outDir": "./dist/esm",
+    "rootDir": "./src",
     "moduleResolution": "Bundler"
   },
   "include": ["src/**/*.ts", "src/**/*.tsx"],

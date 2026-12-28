@@ -18,9 +18,11 @@ jobs:
           node-version: "24"
 
       # pnpm version comes from "packageManager" in package.json
-      - uses: pnpm/action-setup@v4
+      - uses: pnpm/action-setup@v6
 
       - run: pnpm install --frozen-lockfile
+
+      - run: pnpm exec tsc --version
 
       - run: pnpm -w build
 
